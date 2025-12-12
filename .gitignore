@@ -1,0 +1,19 @@
+# Evil-Droid Generated Files
+evilapk/
+*.apk
+*.apk.idsig
+*.idsig
+
+# Working directories
+original/
+payload/
+
+# Generated files
+*.jpeg
+*.txt
+aligned.apk
+evil.apk
+
+# System files
+.DS_Store
+*~
